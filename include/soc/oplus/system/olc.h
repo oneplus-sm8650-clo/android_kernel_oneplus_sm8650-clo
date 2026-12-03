@@ -1,1 +1,1 @@
-../../../../../sm8650-modules/oplus/kernel/dft/include/olc.h
+../../../../../../vendor/oplus/kernel/dft/include/olc.h

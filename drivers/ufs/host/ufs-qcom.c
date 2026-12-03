@@ -51,6 +51,17 @@
 #define CREATE_TRACE_POINTS
 #include "ufs-qcom-trace.h"
 #include <ufs/ufshci.h>
+
+/* OPLUS device_info is optional; weak fallbacks avoid a module dependency */
+__weak int register_device_proc(char *name, char *version, char *vendor)
+{
+	return 0;
+}
+
+__weak int register_device_proc_for_ufsplus(char *name, int *hpb_status, int *tw_status)
+{
+	return 0;
+}
 #include <ufs/ufs_quirks.h>
 #include <ufs/ufshcd-crypto-qti.h>
 #include <../../../fs/proc/internal.h>
