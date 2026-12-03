@@ -71,6 +71,12 @@ obj-$(CONFIG_QCOM_SMCI_PROXY) 	+= smci_proxy.o
 obj-$(CONFIG_BOOTMARKER_PROXY) 	+= bootmarker_proxy.o
 obj-$(CONFIG_KINECTICS_XR_NORDIC) += kxrctrl/
 obj-$(CONFIG_VD628x)      += vd628x/
+#ifdef OPLUS_FEATURE_CHG_BASIC
+obj-$(CONFIG_AW8697_HAPTIC) += vibrator/aw8697_haptic/
+obj-$(CONFIG_SIH_VIBRATOR) += vibrator/si_haptic/
+obj-$(CONFIG_OPLUS_HAPTIC_COMMON) += vibrator/oplus_haptic/
+#endif
+obj-$(CONFIG_OPLUS_POWER_NOTIFIER) += oplus_power_notifier/
 obj-$(CONFIG_USBMUX_PS8822)     += usbmux_ps8822.o
 obj-$(CONFIG_CCI_UTIL)          += dpin_cci_util.o
 obj-$(CONFIG_LONTIUM_LT7911UXC) += lontium-lt7911uxc.o
